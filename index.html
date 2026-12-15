@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>專案三 Google Ads 搜尋廣告投放報告｜逢甲全球行銷碩士班</title>
+<meta name="claude:search" content="以繁體中文撰寫的 Google Ads 搜尋廣告投放成果報告網頁，推廣逢甲大學全球行銷碩士班，課堂上直接開啟此頁做十分鐘簡報。頁面依序說明投放目標與設定、目標客群、關鍵字策略、15 個標題與 4 項說明的撰寫理由、投放過程與優化日誌、成效數據與反思，並附後台截圖為證據。風格為白底黑字、混凝土灰區塊與一處亮黃重點，像一份建築作品集式的報告。">
+<meta name="description" content="1151 行銷資料科學與洞察 專案三：以 NT$150 為逢甲大學全球行銷碩士班投放 Google 搜尋廣告。說明目標客群、關鍵字、15 個標題與 4 項說明的設計理由、投放優化日誌與成效。">
+<meta property="og:title" content="專案三 Google Ads 搜尋廣告投放報告｜逢甲全球行銷碩士班">
+<meta property="og:description" content="NT$150 小額預算的搜尋廣告實作：關鍵字策略、廣告文案、零曝光診斷與優化紀錄。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededeb);--mute:light-dark(#5b5b58,#a8a8a3);--plane:light-dark(#d8d8d4,#2b2b29);--line:light-dark(#c4c4bf,#3c3c39);--yel:#ffe600;--blue:light-dark(#1a0dab,#8ab4f8);--red:light-dark(#b3261e,#f2b8b5);--ok:light-dark(#146c2e,#8fd5a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Hanken Grotesk","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:700}h2{font-size:clamp(28px,4vw,42px)}h3{font-size:19px;line-height:1.35}
+p{margin:0 0 .8em;max-width:68ch}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
+.lead{font-size:18px;color:var(--mute);margin-top:14px}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+figure{margin:0}figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+figure img{border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:700;background:var(--plane)}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav .w{display:flex;gap:6px 22px;overflow-x:auto;white-space:nowrap;padding-block:14px;font-size:15px}
+nav a{text-decoration:none;color:var(--mute);padding:6px 0}nav a:hover,nav a:focus-visible{color:var(--ink);text-decoration:underline}
+nav b{color:var(--ink);margin-inline-end:8px}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+</style>
+<nav aria-label="章節"><div class="w scroll">
+<b>專案三</b>
+<a href="#goal">投放目標</a><a href="#audience">目標客群</a><a href="#keywords">關鍵字</a><a href="#copy">廣告文案</a><a href="#log">投放與優化</a><a href="#result">成效</a><a href="#reflect">反思</a>
+</div></nav>
+
+<style>
+.hero{padding:clamp(36px,6vw,72px) 0 clamp(40px,6vw,72px)}
+.hero .w{display:grid;gap:clamp(28px,5vw,56px);grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.08}
+.who{font-size:15px;color:var(--mute);margin-bottom:18px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.figs div{background:var(--bg);padding:14px 16px}.figs span{display:block;font-size:13.5px;color:var(--mute)}.figs strong{font-size:26px;line-height:1.2}
+.figs .hl{background:var(--yel);color:#111}.figs .hl span{color:#333}
+.serp{background:var(--plane);padding:clamp(18px,3vw,32px)}
+.sbar{display:flex;align-items:center;gap:12px;background:var(--bg);border-radius:999px;padding:12px 20px;font-size:17px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.sbar svg{flex:none}
+.res{background:var(--bg);margin-top:16px;padding:18px 20px;border-radius:12px}
+.spon{font-size:13px;font-weight:700}.site{font-size:14px;margin-top:4px}.url{font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.ttl{color:var(--blue);font-size:19px;line-height:1.35;margin:6px 0 4px}.dsc{font-size:14.5px;color:var(--mute);margin:0}
+.ghost{background:var(--bg);margin-top:12px;padding:16px 20px;border-radius:12px;opacity:.55}
+.ghost i{display:block;height:10px;background:var(--plane);border-radius:5px;margin:8px 0}
+</style>
+<header class="hero"><div class="w">
+<div>
+<p class="who">1151 行銷資料科學與洞察｜行銷碩一｜范艷瓊｜報告日 2026/12/17</p>
+<h1>NT$150，讓想讀行銷研究所的人在 Google 上找到逢甲全球行銷碩士班</h1>
+<p class="lead">專案三：以「網站流量」為目標、「搜尋」為活動類型，為 globalmarketing.fcu.edu.tw 首頁投放搜尋廣告，並記錄從設定、零曝光診斷到調整的完整過程。</p>
+<div class="figs">
+<div><span>匯款預算</span><strong>NT$150</strong></div>
+<div class="hl"><span>扣 5% 營業稅後可操作</span><strong>NT$143</strong></div>
+<div><span>投放期間</span><strong>12/10–12/15</strong></div>
+<div><span>關鍵字／標題／說明</span><strong>28／15／4</strong></div>
+</div>
+</div>
+<figure>
+<div class="serp" role="img" aria-label="搜尋行銷研究所時的廣告呈現示意">
+<div class="sbar"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>行銷研究所</div>
+<div class="res">
+<div class="spon">贊助商</div>
+<div class="site">逢甲大學全球行銷碩士班</div>
+<div class="url">globalmarketing.fcu.edu.tw › 碩士班 › 甄選招生</div>
+<div class="ttl">逢甲全球行銷碩士班｜116學年碩士甄選招生｜12/22起開放報名</div>
+<p class="dsc">逢甲大學全球行銷碩士班，與企業高階主管共同設計課程，用真實個案練就品牌定位力。與英國Essex大學1+1碩士雙聯，在台中就能銜接國際，拓展全球行銷職涯視野。</p>
+</div>
+<div class="ghost"><i style="width:40%"></i><i style="width:75%"></i><i style="width:90%"></i></div>
+</div>
+<figcaption>廣告呈現示意：以本次實際輸入的標題、說明與顯示路徑重建；實際組合由系統依搜尋情境決定。</figcaption>
+</figure>
+</div></header>
+
+<section id="goal"><div class="w">
+<style>
+.choice td:first-child{font-weight:700;white-space:nowrap}
+.mine{font-weight:700}
+.two{display:grid;gap:clamp(24px,4vw,48px);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);margin-top:32px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<h2>投放目標：讓對的人點進首頁</h2>
+<p class="lead">依老師規定以「網站流量」為主要目標、轉換目標為「網頁瀏覽」。每一項設定都先問：系統建議什麼？我的選擇是什麼？為什麼？</p>
+<div class="two">
+<div class="scroll">
+<table class="stack choice">
+<thead><tr><th>設定</th><th>系統預設／建議</th><th>我的選擇與理由</th></tr></thead>
+<tbody>
+<tr><td>活動類型</td><td>最高成效（PMax）</td><td><span class="mine">搜尋</span>：依規定；搜尋字詞能直接對應「想讀研究所」的需求，也較容易追查。</td></tr>
+<tr><td>出價策略</td><td>盡量爭取轉換</td><td><span class="mine">點擊</span> → <span class="mine">曝光比重 100%</span>：無網站管理權限，無法安裝轉換代碼，轉換型出價沒有學習信號；零曝光後改以「先被看見」為優先。</td></tr>
+<tr><td>CPC 上限</td><td>無</td><td><span class="mine">NT$10 → 20 → 30 → 50</span>：起初以 143 元約可換 15 次點擊為考量，診斷出競價不足後逐步提高，最後依老師建議調到 50。</td></tr>
+<tr><td>日預算</td><td>NT$40.12</td><td><span class="mine">NT$25 → 35 → 150</span>：原以 143 ÷ 25 ≈ 6 天對齊投放期；前幾天未放送，最後依老師建議調高。帳戶只剩 143 元，不會超支。</td></tr>
+<tr><td>地區</td><td>台中（依網址判斷）</td><td><span class="mine">全台灣</span>：碩士報考者來自全台各大學，不限台中。</td></tr>
+<tr><td>聯播網</td><td>搜尋夥伴＋多媒體</td><td><span class="mine">只留 Google 搜尋</span>：小額預算集中在搜尋意圖最明確的版位。</td></tr>
+<tr><td>AI Max／自動素材</td><td>可開啟</td><td><span class="mine">關閉</span>：先建立可理解、可追查的基準。</td></tr>
+<tr><td>語言</td><td>—</td><td>2026 年 9 月起搜尋廣告已取消語言設定，改由系統依廣告與到達網頁語言自動比對。</td></tr>
+<tr><td>日期</td><td>不設結束日</td><td><span class="mine">12/10–12/15</span>：16 日整理數據與網頁，17 日報告。</td></tr>
+</tbody></table>
+</div>
+<div>
+<figure><img src="img/ctype.jpg" alt="選擇廣告活動類型畫面，系統推薦最高成效，改選搜尋" loading="lazy"><figcaption>系統預設推薦「最高成效」，依規定改選「搜尋」。</figcaption></figure>
+<figure style="margin-top:20px"><img src="img/forecast.jpg" alt="日預算 25 元的預測畫面：每週約 22 次點擊、平均 CPC 約 7.96 元" loading="lazy"><figcaption>日預算 NT$25 時系統預測：每週約 22 次點擊、平均 CPC 約 NT$7.96。</figcaption></figure>
+</div>
+</div>
+<figure style="margin-top:28px"><img src="img/settings.jpg" alt="活動設定總表：開始 12/10、結束 12/15、地區台灣、全天、所有裝置" loading="lazy"><figcaption>活動設定：FCU_GM_TW_Search_Traffic_v1，地區 Taiwan、全天、所有裝置，12/10 開始、12/15 結束。</figcaption></figure>
+</div></section>
+
+<section id="audience" style="background:var(--plane)"><div class="w">
+<style>
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:0;margin-top:28px;border-top:3px solid var(--ink)}
+.tl div{padding:14px 14px 0 0}.tl b{display:block;font-size:20px}.tl span{font-size:14.5px;color:var(--mute)}
+.tl .now b::after{content:"";display:inline-block;width:10px;height:10px;background:var(--yel);border:2px solid var(--ink);margin-inline-start:8px;vertical-align:middle}
+.who3 h3{margin-bottom:6px}
+</style>
+<h2>目標客群：正在決定讀哪一所行銷研究所的人</h2>
+<div class="grid who3" style="margin-top:28px">
+<div><h3>大三、大四的商管學生</h3><p>正在比較各校行銷相關研究所，會搜尋「行銷研究所」「行銷碩士」「研究所推薦」。搜尋意圖明確，是本次主要對象。</p></div>
+<div><h3>想要國際經歷的人</h3><p>對雙聯學位、海外學歷有興趣。逢甲全球行銷碩士班與英國 Essex 大學的 1+1 碩士雙聯是最大差異點。</p></div>
+<div><h3>已鎖定逢甲的人</h3><p>直接搜尋「逢甲 研究所」「逢甲 全球行銷」，需要的是報名時程與課程特色等確定資訊。</p></div>
+</div>
+<h3 style="margin-top:40px">為什麼是 12 月：投放期正好在甄選報名開始前</h3>
+<div class="tl">
+<div><b>11/27</b><span>簡章公告</span></div>
+<div class="now"><b>12/10–15</b><span>本次廣告投放</span></div>
+<div><b>12/22</b><span>網路報名開始</span></div>
+<div><b>3/3–3/4</b><span>報名、審查資料截止</span></div>
+<div><b>3/14</b><span>面試</span></div>
+</div>
+<p style="margin-top:14px;font-size:14.5px;color:var(--mute)">116 學年度碩士班甄選招生，招生名額 7 名。日期以民國年公告（115/12/22＝2026/12/22）。</p>
+<div class="grid" style="margin-top:28px">
+<figure><img src="img/enroll.jpg" alt="官網 116 學年度碩士班甄選招生時程：115/12/22 開始報名，名額 7 名" loading="lazy"><figcaption>官網招生資訊：時程與名額是標題「12/22起開放報名」「甄選僅招7名」的依據。</figcaption></figure>
+<figure><img src="img/essex.jpg" alt="官網橫幅：逢甲行銷系與英國 Essex 大學碩士班 1+1 國際雙聯" loading="lazy"><figcaption>官網橫幅：「英國Essex 1+1雙聯」「一次拿台英兩個碩士」的依據。</figcaption></figure>
+</div>
+</div></section>
+
+<section id="keywords"><div class="w">
+<style>
+.kw{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:28px}
+.kw div{border-top:3px solid var(--ink);padding-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{border:1px solid var(--line);padding:3px 10px;font-size:14.5px;border-radius:4px}
+.chips .low{border-style:dashed;color:var(--red)}
+.match{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:40px}
+</style>
+<h2>關鍵字：從精準詞組，到因應搜尋量的放寬</h2>
+<p class="lead">第一版用 20 個詞組比對關鍵字，分三類；投放後因多個字詞「搜尋量偏低」而新增 8 個廣泛比對字詞，並以排除關鍵字擋掉求職與考試需求。</p>
+<div class="kw">
+<div><h3>直接相關</h3><p>已鎖定逢甲或本系所的人。</p><div class="chips"><span>逢甲 行銷研究所</span><span>逢甲 全球行銷</span><span>逢甲大學 研究所</span><span>逢甲 碩士班</span><span>全球行銷碩士</span><span>全球行銷 碩士</span></div></div>
+<div><h3>間接相關</h3><p>正在比較行銷研究所的人。</p><div class="chips"><span>行銷研究所</span><span>行銷碩士</span><span>行銷碩士班</span><span class="low">國際行銷 碩士</span><span class="low">品牌行銷 研究所</span><span>商學院 研究所</span><span>行銷研究所 推薦</span><span>台中 研究所</span><span>行銷 研究所 台中</span></div></div>
+<div><h3>延伸需求</h3><p>差異點（雙聯）與時機（甄試）。</p><div class="chips"><span>碩士雙聯學位</span><span>英國 雙聯 碩士</span><span class="low">Essex 雙聯</span><span>研究所 雙聯學位</span><span class="low">碩士甄試 行銷</span></div></div>
+</div>
+<p style="font-size:14.5px;color:var(--mute);margin-top:14px">虛線紅框：投放後顯示「不符合資格－搜尋量偏低」的字詞。</p>
+<div class="match">
+<div><h3>第一版：詞組比對（12/10）</h3><p>預算只有 143 元，採詞組比對，避免出現在「行銷研究所 考古題」「行銷 職缺」等不相關搜尋而浪費點擊。碩士班客群窄，選 20 個精準字詞，而非 50 個廣泛字詞。</p></div>
+<div><h3>第二版：新增廣泛比對（12/12）</h3><div class="chips"><span>行銷研究所</span><span>行銷碩士</span><span>研究所推薦</span><span>碩士班</span><span>研究所甄試</span><span>逢甲研究所</span><span>台中研究所</span><span>雙聯學位</span></div></div>
+<div><h3>排除關鍵字</h3><p>放寬比對後，擋掉不同意圖的搜尋：</p><div class="chips"><span>徵才</span><span>職缺</span><span>考古題</span><span>EMBA</span><span>在職專班</span></div><p style="margin-top:10px;font-size:14.5px;color:var(--mute)">系統曾自動建議 EMBA、在職專班等字詞，但本班並非在職專班，故排除。</p></div>
+</div>
+</div></section>
+
+<section id="copy" style="background:var(--plane)"><div class="w">
+<style>
+.hl15{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:28px}
+.hl15>div{background:var(--bg);padding:20px}
+.hl15 ol{list-style:none;margin:12px 0 10px;padding:0}.hl15 li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:17px}
+.hl15 li small{color:var(--mute);font-size:13px;flex:none}
+.hl15 p{font-size:15px;color:var(--mute);margin:0}
+.desc{margin-top:40px;display:grid;gap:16px}
+.desc div{background:var(--bg);padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:8px 28px}
+@media(max-width:760px){.desc div{grid-template-columns:minmax(0,1fr)}}
+.desc q{quotes:none;font-size:17px}.desc small{color:var(--mute);display:block;font-size:13px}.desc span{font-size:15px;color:var(--mute)}
+</style>
+<h2>廣告文案：15 個標題、4 項說明，各有分工</h2>
+<p class="lead">回應式搜尋廣告會由系統任意組合標題，所以每個標題都要單獨看得懂、彼此不重複。依課堂教的分工：需求、品牌、時機與條件、差異點、學習方式、行動。所有宣稱都能在官網找到依據。</p>
+<div class="hl15">
+<div><h3>品牌：先讓人知道是誰</h3><ol><li>逢甲全球行銷碩士班<small>18/30</small></li><li>逢甲商學院行銷碩士<small>18/30</small></li></ol><p>系所全名，對應「逢甲」相關搜尋，提高廣告關聯性。</p></div>
+<div><h3>需求：回應搜尋的那一刻</h3><ol><li>想讀行銷研究所？<small>16/30</small></li><li>台中讀行銷研究所<small>16/30</small></li></ol><p>直接重複搜尋字詞「行銷研究所」，問句製造對話感。</p></div>
+<div><h3>時機與條件：製造急迫感</h3><ol><li>116學年碩士甄選招生<small>19/30</small></li><li>12/22起開放報名<small>15/30</small></li><li>甄選僅招7名<small>11/30</small></li></ol><p>取自官網招生資訊；原寫 12/23，查證官網後更正為 12/22。</p></div>
+<div><h3>差異點：國際雙聯</h3><ol><li>英國Essex 1+1雙聯<small>17/30</small></li><li>一次拿台英兩個碩士<small>18/30</small></li><li>打造國際行銷實戰力<small>18/30</small></li></ol><p>與其他行銷研究所最不同的地方，把「雙聯」翻成具體利益：兩個碩士學位。</p></div>
+<div><h3>學習方式：實戰</h3><ol><li>企業×師資×學生共學<small>20/30</small></li><li>用真實個案學品牌定位<small>20/30</small></li><li>業師帶你解決企業難題<small>20/30</small></li><li>企業參訪走進產業現場<small>20/30</small></li></ol><p>取自官網的「企業×師資×學生」核心模式。原草稿寫入奧美、Apple 參訪，考量商標政策可能限制刊登而改寫。</p></div>
+<div><h3>行動：給一個點擊的理由</h3><ol><li>立即了解課程特色<small>16/30</small></li></ol><p>「課程特色」也是官網選單名稱，點進去看得到相同字眼。</p></div>
+</div>
+<h3 style="margin-top:44px">4 項說明</h3>
+<div class="desc">
+<div><q>逢甲大學全球行銷碩士班，與企業高階主管共同設計課程，用真實個案練就品牌定位力。</q><span><small>78/90｜課程價值</small>交代「是什麼」與「學到什麼」，對應官網課程特色。</span></div>
+<div><q>116學年碩士甄選12/22起開放報名，僅招收7名，現在就看課程特色與師資介紹。</q><span><small>71/90｜時機＋行動</small>具體日期與名額比「名額有限」更可信，結尾給出下一步。</span></div>
+<div><q>與英國Essex大學1+1碩士雙聯，在台中就能銜接國際，拓展全球行銷職涯視野。</q><span><small>70/90｜差異點</small>把雙聯和「在台中」放在一起，回應想留在中部又想要國際經歷的人。</span></div>
+<div><q>企業×師資×學生三方共學，實際走訪知名企業，把課堂理論帶進產業現場。</q><span><small>68/90｜學習方式</small>補充標題放不下的實作細節，降低「研究所只讀理論」的疑慮。</span></div>
+</div>
+<div class="grid" style="margin-top:32px">
+<div><h3>顯示路徑</h3><p>globalmarketing.fcu.edu.tw / <b>碩士班</b> / <b>甄選招生</b>：讓搜尋者在點擊前就知道這是碩士班招生資訊；不影響實際到達網頁（官網首頁）。</p><p>建立時系統顯示最佳化分數 90.6%。</p></div>
+<figure><img src="img/ad.jpg" alt="廣告後台：廣告狀態符合資格" loading="lazy"><figcaption>廣告狀態「符合資格」：文案通過審核。</figcaption></figure>
+</div>
+</div></section>
+
+<section id="log"><div class="w">
+<style>
+.steps{list-style:none;padding:0;margin:28px 0 0;border-inline-start:3px solid var(--ink)}
+.steps li{padding:0 0 26px 24px;position:relative}
+.steps li::before{content:"";position:absolute;inset-inline-start:-9px;top:6px;width:15px;height:15px;background:var(--bg);border:3px solid var(--ink);border-radius:50%}
+.steps .fix::before{background:var(--ink)}
+.steps time{font-weight:700;font-size:15px}.steps .tag{font-size:13px;border:1px solid var(--line);padding:1px 8px;margin-inline-start:8px;border-radius:4px;color:var(--mute)}
+.steps h3{margin:4px 0 4px}.steps p{margin:0;color:var(--mute)}
+.steps blockquote{margin:8px 0 0;padding:10px 14px;border-inline-start:4px solid var(--yel);background:var(--plane);font-size:15.5px}
+.ev{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:36px;align-items:start}
+</style>
+<h2>投放過程：零曝光，一步步找原因</h2>
+<p class="lead">入帳後連續兩天曝光為 0。依課堂教的「沒有曝光的診斷順序」：先查狀態與付款，再查字詞與搜尋量，最後才調整出價，一次只改一個主要變因。</p>
+<ol class="steps">
+<li><time>12/10 00:38</time><span class="tag">付款</span><h3>手機銀行匯款 NT$150 至 Google 虛擬帳號</h3><p>帳戶要求單次最低儲值 400 元，但虛擬帳號仍收到 150 元；手續費 0。</p></li>
+<li><time>12/11 12:51</time><span class="tag">入帳</span><h3>入帳 NT$150，可用資金 NT$143</h3><p>150 − 7（5% 營業稅預付）＝ 143。廣告狀態「符合資格（學習中）」。</p></li>
+<li><time>12/12 00:20</time><span class="tag">觀察</span><h3>約 12 小時仍 0 曝光；多個字詞顯示「搜尋量偏低」</h3><p>國際行銷 碩士、碩士甄試 行銷、品牌行銷 研究所、Essex 雙聯 等詞組比對字詞不符合資格。</p></li>
+<li class="fix"><time>12/12 00:45</time><span class="tag">調整</span><h3>新增 8 個廣泛比對字詞與 5 個排除關鍵字</h3><p>出價維持不變，只改關鍵字一個變因。</p></li>
+<li><time>12/12 12:10</time><span class="tag">觀察</span><h3>仍 0 曝光；檢查通知中心</h3><p>「台灣稅務資訊已獲准」，無政策或付款問題；「廣告活動即將結束」為設定的結束日，不延長。</p></li>
+<li class="fix"><time>12/12 15:25</time><span class="tag">調整</span><h3>CPC 上限 NT$10 → 20，日預算 NT$25 → 35</h3><p>12/10–11 未放送，剩 4 天、餘額 143 元，35 × 4 ≈ 140。系統建議改「盡量爭取轉換」，因無轉換追蹤而維持「點擊」。</p></li>
+<li><time>12/13 17:58</time><span class="tag">診斷</span><h3>以「廣告預覽及診斷」工具檢查</h3><p>搜尋「行銷研究所」：廣告符合資格、有時可能顯示，但此次診斷未顯示；廣泛比對同字詞因與詞組重複而由系統擇一。判斷：帳戶沒有被封鎖，推測原因是 12 月研究所招生旺季的競價，出價與廣告評級不足（後台未明確說明）。</p></li>
+<li class="fix"><time>12/14 00:06</time><span class="tag">調整</span><h3>出價策略改為「曝光比重」</h3><p>搜尋結果頁任何位置、目標 100%、CPC 上限 NT$30。剩約 1.5 天，優先取得曝光；曝光不收費，只有點擊才計費。（老師規定可選「點擊」或「曝光比重」。）</p></li>
+<li><time>12/14 10:20</time><span class="tag">診斷</span><h3>再查一次：診斷工具找不到相符關鍵字</h3><p>查「行銷研究所」「碩士班」「行銷碩士班」（台灣、台中皆試）都顯示「系統在您的帳戶中找不到與查詢相符的關鍵字」，但這些字詞在列表中皆為「符合資格」。另檢查政策摘要：「沒有任何廣告問題」、帳戶「運作中」，3 項帳戶項目皆為建議而非必要。</p></li>
+<li><time>12/14 11:10</time><span class="tag">請教</span><h3>附截圖向老師說明，老師指出原因</h3><blockquote>「妳選的關鍵字可能競價價錢大多比妳設定的 CPC 高，無法競爭，才投不出去。」<br>「因為目前沒有時間了，可以 CPC 加到 50，日預算加到 100 甚至 150 都可以。」</blockquote></li>
+<li class="fix"><time>12/14 11:40</time><span class="tag">調整</span><h3>CPC 上限 NT$30 → 50，日預算 NT$35 → 150</h3><p>出價策略維持曝光比重 100%。帳戶可用餘額只有 143 元，日預算再高也不會超支。</p></li>
+</ol>
+<div class="ev">
+<figure><img src="img/kwstatus.jpg" alt="關鍵字狀態：部分字詞不符合資格、搜尋量偏低" loading="lazy"><figcaption>12/12 關鍵字狀態：「不符合資格－搜尋量偏低」。</figcaption><img src="img/kwtw.jpg" alt="12/14 關鍵字列表：碩士班等廣泛比對字詞符合資格，曝光 0" loading="lazy" style="margin-top:12px"><figcaption>12/14 新增的廣泛比對字詞皆「符合資格」，曝光仍為 0。</figcaption></figure>
+<figure><img src="img/diag.jpg" alt="12/13 診斷原因：此次未顯示；同群組已有評級相同或更高的廣告" loading="lazy"><figcaption>12/13 診斷原因：符合資格，但此次診斷未顯示。</figcaption><img src="img/diagtw.jpg" alt="12/14 廣告預覽與診斷：廣告目前未放送，找不到與查詢相符的關鍵字" loading="lazy" style="margin-top:12px"><figcaption>12/14 再查：「廣告目前未放送」「找不到與查詢相符的關鍵字」。</figcaption></figure>
+<figure><img src="img/bid.jpg" alt="出價設定改為曝光比重，任何位置，目標 100%，CPC 上限 30 元" loading="lazy"><figcaption>12/14 出價改為「曝光比重」。</figcaption><img src="img/pay.jpg" alt="帳單：12 月 10 日手動付款 150 元，可用資金 143 元" loading="lazy" style="margin-top:12px"><figcaption>帳單：手動付款 $150、可用 $143。</figcaption></figure>
+</div>
+</div></section>
+
+<section id="result" style="background:var(--plane)"><div class="w">
+<style>
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.kpi div{background:var(--bg);padding:18px}.kpi span{display:block;font-size:14px;color:var(--mute)}.kpi strong{font-size:clamp(30px,4vw,40px);line-height:1.2}.kpi small{display:block;font-size:13px;color:var(--mute)}
+.note{font-size:14.5px;color:var(--mute);margin-top:12px}
+</style>
+<h2 id="result-title">成效：全程 0 曝光、0 點擊</h2>
+<p class="lead">本次以曝光、點擊、點閱率、平均 CPC 與費用評估。因無法在學校官網安裝 Google 代碼，轉換（網頁瀏覽）無法由 Ads 直接衡量。</p>
+<div class="kpi">
+<div><span>曝光次數</span><strong>0</strong><small>12/9–12/16</small></div>
+<div><span>點擊次數</span><strong>0</strong><small>12/9–12/16</small></div>
+<div><span>點閱率 CTR</span><strong>—</strong><small>曝光為 0，無法計算</small></div>
+<div><span>平均 CPC</span><strong>—</strong><small>點擊為 0，無法計算</small></div>
+<div><span>費用</span><strong>NT$0</strong><small>可用 NT$143 未動用</small></div>
+</div>
+<p class="note">廣告活動已於 12/15 結束，統計區間 12/9–12/16。CPC 調至 NT$50、日預算調至 NT$150 後仍為 0 曝光。因全程無曝光，無法分析年齡、性別、裝置與管道成效。</p>
+<figure style="margin-top:24px"><img src="img/final.jpg" alt="廣告群組頁：12/9–16 點擊 0、曝光 0、費用 $0，廣告活動已結束" loading="lazy"><figcaption>最終數據（12/9–16）：點擊 0、曝光 0、費用 $0.00，狀態「廣告活動已結束」。</figcaption></figure>
+</div></section>
+
+<section id="reflect"><div class="w">
+<style>
+.lessons{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:28px}
+.lessons div{border-top:3px solid var(--ink);padding-top:14px}
+.next{margin-top:44px;background:var(--plane);padding:clamp(20px,3vw,32px)}
+.next ul{margin:10px 0 0;padding-inline-start:20px}.next li{margin:6px 0}
+</style>
+<h2>反思：小預算投放，最先要過的是「能不能被看見」</h2>
+<div class="lessons">
+<div><h3>精準與搜尋量的取捨</h3><p>詞組比對能避免浪費，但碩士班是小眾需求，太精準的字詞連參加競價的資格都沒有。小預算更需要先確認每個字詞「有沒有人搜尋」。</p></div>
+<div><h3>CPC 要看市場，不是看自己的預算</h3><p>12 月是研究所招生季，各校同時投放。我用「預算 ÷ 想要的點擊數」反推 CPC，但競價價格由市場決定；老師也指出，關鍵字的競價大多高於我設定的 CPC。廣告符合資格不代表會出現。最終仍為 0 曝光；依診斷結果與老師說明，推測是競價低於市場價且處於招生旺季，但後台未提供明確原因，無法確認。</p></div>
+<div><h3>系統建議要先判斷再採用</h3><p>系統多次建議 PMax、盡量爭取轉換、提高預算、套用建議字詞（含 EMBA、在職專班）。依本案條件逐一判斷，未盲目套用。</p></div>
+<div><h3>量測限制要先說清楚</h3><p>沒有網站管理權限就無法安裝轉換代碼，「網頁瀏覽」只能以點擊近似，也無法使用轉換型出價。</p></div>
+</div>
+<div class="next">
+<h3>如果用同樣的預算再投一次</h3>
+<ul>
+<li>上線前先用關鍵字規劃工具確認搜尋量與「頁首出價」區間，以此設定 CPC 上限，而不是用預算反推。</li><li>刪掉搜尋量太低的字詞，以少量廣泛比對＋排除關鍵字起步。</li>
+<li>投放第一天就用「廣告預覽及診斷」檢查，不要等兩天。</li>
+<li>避開招生旺季的激烈競價時段，或一開始就以「曝光比重」取得基準數據。</li>
+<li>到達網頁改用招生資訊頁，讓廣告承諾與頁面內容更一致，提升廣告評級。</li>
+</ul>
+</div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14.5px;color:var(--mute)}
+footer a{color:var(--ink)}footer ul{padding-inline-start:18px;margin:8px 0 0}
+</style>
+<footer><div class="w">
+<p><b style="color:var(--ink)">資料來源</b></p>
+<ul>
+<li><a href="https://globalmarketing.fcu.edu.tw/">逢甲大學全球行銷碩士班官網</a>（招生時程、名額、雙聯、課程特色）</li>
+<li><a href="https://support.google.com/google-ads/answer/1722078">Google Ads 說明：語言指定</a>（2026 年 9 月起搜尋廣告取消語言設定）</li>
+<li>課程講義：行銷資料科學與洞察〈Google Ads 介紹與操作〉</li>
+<li>Google Ads 後台截圖（12/9–12/14）；截圖已省略帳號與付款資訊</li>
+</ul>
+<p style="margin-top:16px">1151 行銷資料科學與洞察｜專案三｜范艷瓊</p>
+</div></footer>
+
+</body>
+</html>
