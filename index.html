@@ -61,7 +61,10 @@ aside{position:sticky;top:0;height:100vh;overflow:auto;padding:28px 22px;border-
 @media(max-width:960px){
 .layout{grid-template-columns:minmax(0,1fr)}
 aside{position:sticky;z-index:20;height:auto;padding:12px 14px 8px;border-right:0;border-bottom:1px solid var(--line);gap:8px}
-.brand .eb,.brand p,.side-foot,.prog,.hint,.tab small{display:none}.brand h1{font-size:16px;margin:0}
+.brand .eb,.brand p,.side-foot a,.prog,.hint,.tab small{display:none}
+.side-foot{position:absolute;top:8px;right:12px;margin:0;display:block}
+.side-foot button{font-size:0;padding:5px 10px;gap:0}.side-foot button span{font-size:17px}
+.brand h1{padding-right:48px}.brand h1{font-size:16px;margin:0}
 .tabs{flex-direction:row;overflow-x:auto;scrollbar-width:none}
 .tab{grid-template-columns:auto auto;flex:none;padding:6px 12px;gap:6px}.tab i{grid-row:auto;font-size:13px}.tab b{font-size:13.5px}}
 .content{min-width:0}
