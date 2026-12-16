@@ -11,141 +11,169 @@
 <meta property="og:locale" content="zh_TW">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
 :root{
---bg:#f6f5fb;--card:#fff;--ink:#2d2a3a;--mute:#6c6880;--line:#e7e4f0;
---lav:#ece8fb;--lav-i:#6a5bc4;--mint:#e2f4eb;--mint-i:#2f7a5b;--peach:#fdeee4;--peach-i:#b25d38;
---sky:#e4effb;--sky-i:#3a6ea5;--rose:#fbe8ee;--rose-i:#b04a68;--butter:#fcf5da;--butter-i:#866a12;
---hero:linear-gradient(120deg,#e8e3fb 0%,#fbe9e4 58%,#e2f2ea 100%);--shadow:0 1px 2px rgba(45,42,58,.04),0 6px 20px rgba(45,42,58,.06)}
+--bg:#fdf7f9;--card:#fff;--ink:#3b2d34;--mute:#806d76;--line:#f0e1e7;
+--pink:#f9dfe8;--pink-i:#c0587b;--pink-s:#fcedf2;
+--lav:#eee9fb;--lav-i:#6f5fc0;--mint:#e3f3ec;--mint-i:#2f7a5b;--peach:#fdece3;--peach-i:#ad5e3a;
+--sky:#e6effa;--sky-i:#3d6c9e;--butter:#fbf4dc;--butter-i:#866912;
+--hero:linear-gradient(140deg,#fbe1ea 0%,#fdf1f4 55%,#f2ecfb 100%);--shadow:0 2px 14px rgba(192,88,123,.07)}
 :root[data-theme=dark]{
---bg:#1b1a23;--card:#252431;--ink:#ece9f5;--mute:#a9a5b8;--line:#363445;
---lav:#322e4a;--lav-i:#c3b8ff;--mint:#22372e;--mint-i:#9fdcc0;--peach:#3b2d25;--peach-i:#f3b996;
---sky:#22314a;--sky-i:#a8cbf0;--rose:#3c2530;--rose-i:#f2a9bf;--butter:#38321f;--butter-i:#e6cd7a;
---hero:linear-gradient(120deg,#2c2842 0%,#392a2b 58%,#21332b 100%);--shadow:0 1px 2px rgba(0,0,0,.2),0 6px 20px rgba(0,0,0,.25)}
+--bg:#1f191c;--card:#2a2327;--ink:#f3e9ee;--mute:#bba9b1;--line:#3c3137;
+--pink:#4a2a38;--pink-i:#f5aac4;--pink-s:#33252b;
+--lav:#332e4a;--lav-i:#c6bbff;--mint:#22372e;--mint-i:#9fdcc0;--peach:#3d2d25;--peach-i:#f3b996;
+--sky:#23314a;--sky-i:#a8cbf0;--butter:#39321f;--butter-i:#e6cd7a;
+--hero:linear-gradient(140deg,#3d2531 0%,#2c2227 55%,#2b2738 100%);--shadow:0 2px 14px rgba(0,0,0,.3)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
---bg:#1b1a23;--card:#252431;--ink:#ece9f5;--mute:#a9a5b8;--line:#363445;
---lav:#322e4a;--lav-i:#c3b8ff;--mint:#22372e;--mint-i:#9fdcc0;--peach:#3b2d25;--peach-i:#f3b996;
---sky:#22314a;--sky-i:#a8cbf0;--rose:#3c2530;--rose-i:#f2a9bf;--butter:#38321f;--butter-i:#e6cd7a;
---hero:linear-gradient(120deg,#2c2842 0%,#392a2b 58%,#21332b 100%);--shadow:0 1px 2px rgba(0,0,0,.2),0 6px 20px rgba(0,0,0,.25)}}
+--bg:#1f191c;--card:#2a2327;--ink:#f3e9ee;--mute:#bba9b1;--line:#3c3137;
+--pink:#4a2a38;--pink-i:#f5aac4;--pink-s:#33252b;
+--lav:#332e4a;--lav-i:#c6bbff;--mint:#22372e;--mint-i:#9fdcc0;--peach:#3d2d25;--peach-i:#f3b996;
+--sky:#23314a;--sky-i:#a8cbf0;--butter:#39321f;--butter-i:#e6cd7a;
+--hero:linear-gradient(140deg,#3d2531 0%,#2c2227 55%,#2b2738 100%);--shadow:0 2px 14px rgba(0,0,0,.3)}}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:130px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{margin:0;line-height:1.3;font-weight:700}
-h2{font-size:clamp(22px,2.6vw,28px)}h3{font-size:17px}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.35;font-family:"Noto Serif TC","Noto Sans TC",serif;font-weight:700}
+h2{font-size:clamp(22px,2.4vw,27px)}h3{font-size:17px}
 p{margin:0 0 .7em}a{color:inherit}img{max-width:100%;display:block}
-.w{max-width:1200px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+.num,.facts b,.kpis strong,.tl b,.steps time,.hlg li small,.desc i{font-family:Nunito,"Noto Sans TC",sans-serif}
 .muted{color:var(--mute)}.small{font-size:14px}
-/* top bar */
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:14px;padding-block:12px}
-.logo{flex:none;width:42px;height:42px;border-radius:12px;background:var(--lav);color:var(--lav-i);display:grid;place-items:center;font:700 13px Inter,sans-serif}
-.ttl{flex:1}.ttl b{display:block;font-size:16.5px;line-height:1.35}.ttl span{font-size:13px;color:var(--mute)}
-.ttl a{color:var(--sky-i)}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:500;white-space:nowrap}
-.c-lav{background:var(--lav);color:var(--lav-i)}.c-mint{background:var(--mint);color:var(--mint-i)}.c-peach{background:var(--peach);color:var(--peach-i)}
-.c-sky{background:var(--sky);color:var(--sky-i)}.c-rose{background:var(--rose);color:var(--rose-i)}.c-butter{background:var(--butter);color:var(--butter-i)}
-.acts{display:flex;gap:8px;align-items:center}
-.btn{border:0;cursor:pointer;font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:10px;background:var(--lav-i);color:var(--card);text-decoration:none}
-:root[data-theme=dark] .btn{color:#1b1a23}
-.ico{border:1px solid var(--line);background:var(--card);color:var(--ink);width:36px;height:36px;border-radius:10px;cursor:pointer;display:grid;place-items:center}
-@media(max-width:900px){.acts .chip{display:none}}
-@media(max-width:560px){.btn{display:none}.ttl span{display:none}}
-.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
-.tab{flex:none;display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:10px;font-size:14px;color:var(--mute);text-decoration:none;border:1px solid transparent}
-.tab i{font-style:normal;width:20px;height:20px;border-radius:50%;background:var(--line);display:grid;place-items:center;font-size:11.5px;font-weight:700;color:var(--mute)}
-.tab:hover{background:var(--card)}
-.tab[aria-selected=true]{background:var(--card);color:var(--ink);font-weight:600;border-color:var(--line);box-shadow:var(--shadow)}
-.tab[aria-selected=true] i{background:var(--lav-i);color:var(--card)}
 /* layout */
-main{padding:28px 0 80px}
-.panel{display:grid;gap:22px}.panel[hidden]{display:none}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.6vw,28px);box-shadow:var(--shadow)}
-.head{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}
-.head .badge{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center}
-.head p{margin:2px 0 0;color:var(--mute);font-size:14.5px}
-.g2{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-.g3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
-.tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.layout{display:grid;grid-template-columns:272px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:28px 22px;border-right:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;gap:22px}
+.brand .eb{font-size:12px;letter-spacing:.08em;color:var(--pink-i);font-weight:700}
+.brand h1{font-size:20px;margin:6px 0 8px}
+.brand p{font-size:13px;color:var(--mute);margin:0;line-height:1.6}
+.tabs{display:flex;flex-direction:column;gap:4px}
+.tab{display:grid;grid-template-columns:34px 1fr;gap:0 10px;align-items:center;padding:10px 12px;border-radius:14px;text-decoration:none;color:var(--ink)}
+.tab i{grid-row:span 2;font:800 15px Nunito,sans-serif;font-style:normal;color:var(--mute);text-align:center}
+.tab b{font-size:14.5px;font-weight:500}.tab small{font-size:12px;color:var(--mute)}
+.tab:hover{background:var(--pink-s)}
+.tab[aria-selected=true]{background:var(--pink)}
+.tab[aria-selected=true] i,.tab[aria-selected=true] b{color:var(--pink-i);font-weight:700}
+.prog{height:4px;border-radius:4px;background:var(--line);overflow:hidden}.prog span{display:block;height:100%;width:20%;background:var(--pink-i);border-radius:4px;transition:width .3s}
+.side-foot{margin-top:auto;display:grid;gap:8px;font-size:13.5px}
+.side-foot a,.side-foot button{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;cursor:pointer;text-decoration:none}
+.side-foot a:hover,.side-foot button:hover{border-color:var(--pink-i)}
+.hint{font-size:12px;color:var(--mute);text-align:center}
+@media(max-width:960px){
+.layout{grid-template-columns:minmax(0,1fr)}
+aside{position:sticky;z-index:20;height:auto;padding:12px 14px 8px;border-right:0;border-bottom:1px solid var(--line);gap:8px}
+.brand .eb,.brand p,.side-foot,.prog,.hint,.tab small{display:none}.brand h1{font-size:16px;margin:0}
+.tabs{flex-direction:row;overflow-x:auto;scrollbar-width:none}
+.tab{grid-template-columns:auto auto;flex:none;padding:6px 12px;gap:6px}.tab i{grid-row:auto;font-size:13px}.tab b{font-size:13.5px}}
+.content{min-width:0}
+main{padding:clamp(18px,3vw,40px);max-width:1100px;margin:0 auto}
+.panel{display:grid;gap:24px}.panel[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.6vw,30px);box-shadow:var(--shadow)}
+.head{margin-bottom:18px}
+.head::before{content:attr(data-eb);display:block;font:800 12px Nunito,sans-serif;letter-spacing:.12em;color:var(--pink-i);margin-bottom:4px}
+.head p{margin:6px 0 0;color:var(--mute);font-size:14.5px;max-width:72ch}
+.g2{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.g3{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 11px;border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.c-lav{background:var(--lav);color:var(--lav-i)}.c-mint{background:var(--mint);color:var(--mint-i)}.c-peach{background:var(--peach);color:var(--peach-i)}
+.c-sky{background:var(--sky);color:var(--sky-i)}.c-rose,.c-pink{background:var(--pink);color:var(--pink-i)}.c-butter{background:var(--butter);color:var(--butter-i)}
 /* hero */
-.hero{background:var(--hero);border-radius:22px;padding:clamp(22px,3.5vw,40px);display:grid;gap:28px;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;border:1px solid var(--line)}
-@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
-.hero h1{font-size:clamp(24px,3.2vw,36px);margin:12px 0 10px}
+.hero{background:var(--hero);border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;gap:32px;grid-template-columns:minmax(0,1.15fr) minmax(0,.95fr);align-items:center}
+@media(max-width:1100px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero .eb{font:800 12.5px Nunito,sans-serif;letter-spacing:.12em;color:var(--pink-i)}
+.hero h1{font-size:clamp(25px,3vw,36px);margin:10px 0 12px}
 .hero .lead{color:var(--mute);font-size:15.5px}
-.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
-@media(max-width:560px){.mini{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.mini div{background:color-mix(in srgb,var(--card) 75%,transparent);border-radius:14px;padding:12px;text-align:center}
-.mini b{display:block;font:700 20px/1.2 Inter,sans-serif}.mini span{font-size:12.5px;color:var(--mute)}
-.serp{background:var(--card);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;margin:22px 0 0;padding:0}
+.facts div{padding:0 16px;white-space:nowrap;border-left:2px solid var(--pink-i)}.facts div:first-child{padding-left:0;border-left:0}
+.facts dt{font-size:12.5px;color:var(--mute)}.facts dd{margin:0}.facts b{font-size:20px;color:var(--ink)}
+@media(max-width:600px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.facts div,.facts div:first-child{padding:0 0 0 12px;border-left:2px solid var(--pink-i)}}
+.serp{background:var(--card);border-radius:20px;padding:18px;box-shadow:var(--shadow);transform:rotate(-1deg)}
+@media(max-width:1100px){.serp{transform:none}}
 .sbar{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px}
 .res{margin-top:14px}.spon{font-size:12.5px;font-weight:700}.site{font-size:13.5px}.url{font-size:12.5px;color:var(--mute);overflow-wrap:anywhere}
 .adt{color:var(--sky-i);font-size:17px;line-height:1.4;margin:6px 0 4px}.dsc{font-size:13.5px;color:var(--mute);margin:0}
-/* stat card */
-.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);position:relative}
-.stat .badge{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:10px;display:grid;place-items:center}
-.stat span{font-size:13.5px;color:var(--mute)}.stat strong{display:block;font:700 clamp(28px,3.4vw,36px)/1.2 Inter,sans-serif;margin:6px 0 2px}
-.stat small{font-size:12.5px;color:var(--mute)}
-.hl{border-radius:16px;padding:16px 18px}.hl small{font-size:12px;font-weight:700;opacity:.85}.hl b{display:block;font-size:17px;margin:4px 0}.hl p{font-size:14px;margin:0;color:var(--ink)}
+/* story strip */
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}}
+.story .hl{background:none!important;color:var(--ink)!important;padding:20px 22px;border-left:1px dashed var(--line)}
+.story .hl:first-child{border-left:0}
+@media(max-width:760px){.story .hl{border-left:0;border-top:1px dashed var(--line)}.story .hl:first-child{border-top:0}}
+.story small{font:800 12px Nunito,sans-serif;letter-spacing:.1em;color:var(--pink-i)}
+.story b{display:block;font-family:"Noto Serif TC",serif;font-size:17px;margin:4px 0}.story p{font-size:14px;color:var(--mute);margin:0}
 /* table */
 table{border-collapse:collapse;width:100%;font-size:14.5px}
-th,td{text-align:start;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;color:var(--mute);font-weight:600}
+th,td{text-align:start;padding:11px 12px;border-bottom:1px dashed var(--line);vertical-align:top}
+thead th{font-size:12.5px;color:var(--pink-i);font-weight:700;background:var(--pink-s);border-bottom:0}
+thead th:first-child{border-radius:10px 0 0 10px}thead th:last-child{border-radius:0 10px 10px 0}
 td:first-child{font-weight:600;white-space:nowrap}
-.mine{font-weight:700;color:var(--lav-i)}
-@media(max-width:640px){thead{display:none}tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0}td:nth-child(2)::before{content:"系統：";color:var(--mute)}}
+.mine{font-weight:700;color:var(--pink-i)}
+@media(max-width:640px){thead{display:none}tr{display:grid;padding:10px 0;border-bottom:1px dashed var(--line)}td{border:0;padding:2px 0}td:nth-child(2)::before{content:"系統：";color:var(--mute)}}
 /* figures */
-figure{margin:0}figure img{border-radius:12px;border:1px solid var(--line);cursor:zoom-in;background:#fff}
-figcaption{font-size:13px;color:var(--mute);margin-top:8px}
-.figs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
+figure{margin:0}figure img{border-radius:14px;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+figcaption{font-size:13px;color:var(--mute);margin-top:8px;padding-left:10px;border-left:2px solid var(--pink)}
+.figs{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
 /* timeline */
-.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:6px}
-@media(max-width:700px){.tl{grid-template-columns:minmax(0,1fr)}}
-.tl div{border-radius:14px;padding:12px 14px;background:var(--bg);border:1px solid var(--line)}
-.tl b{display:block;font:700 17px Inter,sans-serif}.tl span{font-size:13.5px;color:var(--mute)}
-.tl .now{background:var(--lav);border-color:transparent}.tl .now b,.tl .now span{color:var(--lav-i)}
-/* chips */
+.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:6px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.tl div{position:relative;padding:26px 10px 0 0}
+.tl div::before{content:"";position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--line)}
+.tl b{display:block;font-size:17px;font-weight:800}.tl span{font-size:13.5px;color:var(--mute)}
+.tl .now::before{background:var(--pink-i);border-color:var(--pink)}.tl .now b{color:var(--pink-i)}
+@media(max-width:700px){.tl{grid-template-columns:minmax(0,1fr)}.tl::before{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto}.tl div{padding:0 0 14px 30px}}
+/* keywords */
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
-.chips span{background:var(--bg);border:1px solid var(--line);padding:3px 11px;font-size:13.5px;border-radius:999px}
-.chips .low{background:var(--rose);color:var(--rose-i);border:1px dashed var(--rose-i)}
-.kwc{border-radius:16px;padding:16px 18px}
+.chips span{background:var(--card);border:1px solid var(--line);padding:2px 11px;font-size:13.5px;border-radius:8px}
+.chips .low{color:var(--pink-i);border:1px dashed var(--pink-i);background:var(--pink-s)}
+.kwc{border-radius:18px;padding:16px 18px;background:var(--bg)!important;color:var(--ink)!important;border-top:4px solid currentColor}
+.kwc.c-lav{border-top-color:var(--lav-i)}.kwc.c-sky{border-top-color:var(--sky-i)}.kwc.c-peach{border-top-color:var(--peach-i)}
 .kwc h3{font-size:16px}.kwc p{font-size:14px;color:var(--mute);margin:2px 0 0}
 /* headlines */
-.hlg{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
-.hlg h3{font-size:15.5px;display:flex;align-items:center;gap:8px}
-.hlg ol{list-style:none;margin:10px 0;padding:0}
-.hlg li{display:flex;justify-content:space-between;gap:12px;padding:7px 10px;margin-bottom:6px;border-radius:10px;background:var(--bg);font-size:15.5px}
-.hlg li small{color:var(--mute);font:500 12px Inter,sans-serif;flex:none;align-self:center}
+.hlg{border:1px dashed var(--line);border-radius:18px;padding:16px 18px}
+.hlg h3{font-size:15.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hlg ol{margin:10px 0;padding-left:22px;color:var(--pink-i)}
+.hlg li{padding:5px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hlg li>*{color:var(--ink)}
+.hlg li{display:list-item}.hlg li small{float:right;color:var(--mute);font-size:12px;margin-top:3px}
 .hlg p{font-size:13.5px;color:var(--mute);margin:0}
 .desc{display:grid;gap:12px}
-.desc div{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,.8fr);gap:6px 18px;align-items:start;padding:14px 16px;border-radius:14px;background:var(--bg)}
+.desc div{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,.8fr);gap:6px 18px;align-items:start;padding:14px 16px;border-radius:16px;background:var(--pink-s)}
 @media(max-width:760px){.desc div{grid-template-columns:auto minmax(0,1fr)}.desc div span{grid-column:2}}
-.desc i{font:700 13px Inter,sans-serif;font-style:normal;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--lav);color:var(--lav-i)}
-.desc q{quotes:none;font-size:15.5px}.desc span{font-size:13.5px;color:var(--mute)}.desc small{display:block;font-weight:600;color:var(--ink)}
+.desc i{font-weight:800;font-size:18px;font-style:normal;color:var(--pink-i);width:26px}
+.desc q{quotes:"「" "」";font-size:15.5px}.desc span{font-size:13.5px;color:var(--mute)}.desc small{display:block;font-weight:700;color:var(--ink)}
 /* steps */
-.steps{list-style:none;padding:0;margin:0;position:relative}
-.steps::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.steps li{position:relative;padding:0 0 20px 40px}
-.steps li::before{content:"";position:absolute;left:4px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--line)}
-.steps li.fix::before{border-color:var(--mint-i);background:var(--mint)}
-.steps time{font:600 14px Inter,sans-serif}
-.steps .chip{margin-left:8px;padding:1px 10px;font-size:12px}
-.steps h3{margin:4px 0 2px;font-size:16px}.steps p{margin:0;color:var(--mute);font-size:14.5px}
-blockquote{margin:8px 0 0;padding:12px 16px;border-radius:12px;background:var(--rose);color:var(--ink);font-size:14.5px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 18px;padding:14px 16px;border-radius:16px;background:var(--bg)}
+.steps li.fix{background:var(--pink-s);box-shadow:inset 4px 0 0 var(--pink-i)}
+@media(max-width:640px){.steps li{grid-template-columns:minmax(0,1fr)}}
+.steps time{font-weight:800;font-size:14px;color:var(--ink)}
+.steps .chip{justify-self:start;align-self:start;font-size:12px}
+.steps li>time,.steps li>.chip{grid-column:1}
+.steps h3,.steps p,.steps blockquote{grid-column:2}
+@media(min-width:641px){.steps li>.chip{grid-row:2}.steps h3{grid-row:1}}
+@media(max-width:640px){.steps h3,.steps p,.steps blockquote{grid-column:1}}
+.steps h3{font-size:16px;margin:0}.steps p{margin:0;color:var(--mute);font-size:14.5px}
+blockquote{margin:8px 0 0;padding:12px 16px;border-radius:12px;background:var(--card);border:1px solid var(--pink);font-size:14.5px}
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpis div{padding:20px 22px;border-left:1px dashed var(--line)}.kpis div:first-child{border-left:0}
+.kpis span{font-size:13px;color:var(--mute)}.kpis strong{display:block;font-size:clamp(30px,3.4vw,40px);font-weight:800;line-height:1.2;color:var(--pink-i);margin:4px 0}
+.kpis small{font-size:12.5px;color:var(--mute)}
 /* lessons */
-.les{border-radius:16px;padding:16px 18px}.les h3{font-size:16px;margin-bottom:6px}.les p{font-size:14.5px;margin:0}
-.next ol{margin:6px 0 0;padding-left:22px}.next li{margin:6px 0;font-size:15px}
-.note{border-radius:14px;padding:12px 16px;background:var(--butter);color:var(--ink);font-size:14.5px}
-/* pager, footer, lightbox */
-.pager{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px;box-shadow:var(--shadow);font:600 13px Inter,sans-serif}
-.pager button{border:0;background:none;color:var(--ink);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px}
-.pager button:hover{background:var(--lav)}
-footer{border-top:1px solid var(--line);padding:28px 0 90px;font-size:14px;color:var(--mute)}
+.les{border-radius:18px;padding:16px 18px}.les h3{font-size:16px;margin-bottom:6px}.les p{font-size:14.5px;margin:0;color:var(--ink)}
+.next ol{margin:6px 0 0;padding-left:22px}.next li{margin:6px 0;font-size:15px}.next li::marker{color:var(--pink-i);font-weight:700}
+.note{border-radius:16px;padding:12px 16px;background:var(--pink-s);border:1px dashed var(--pink-i);font-size:14.5px}
+/* chapter nav */
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.pn button{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:14px 18px;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
+.pn button:hover{border-color:var(--pink-i);background:var(--pink-s)}
+.pn button.nx{text-align:right;grid-column:2}
+.pn small{display:block;font-size:12px;color:var(--mute)}.pn b{font-family:"Noto Serif TC",serif;font-size:15.5px}
+footer{border-top:1px solid var(--line);padding:24px clamp(18px,3vw,40px) 40px;font-size:13.5px;color:var(--mute);max-width:1100px;margin:0 auto}
 footer a{color:var(--sky-i)}footer ul{padding-left:18px;margin:8px 0}
 dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh}
-dialog::backdrop{background:rgba(20,18,30,.72)}
-dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
-@media print{.top .tabs,.pager,.acts{display:none}.panel[hidden]{display:grid!important}.top{position:static}}
+dialog::backdrop{background:rgba(40,22,30,.72)}
+dialog img{max-width:94vw;max-height:90vh;border-radius:14px;cursor:zoom-out}
+@media print{aside,.pn{display:none}.layout{display:block}.panel[hidden]{display:grid!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -167,41 +195,40 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </svg>
 
-<div class="top"><div class="w">
-<div class="bar">
-<div class="logo" aria-hidden="true">FCU</div>
-<div class="ttl"><b>逢甲全球行銷碩士班 — Google Ads 搜尋廣告投放報告</b><span>目標官網：<a href="https://globalmarketing.fcu.edu.tw/" target="_blank" rel="noopener">globalmarketing.fcu.edu.tw ↗</a>｜1151 行銷資料科學與洞察｜專案三</span></div>
-<div class="acts">
-<span class="chip c-lav"><svg width="14" height="14"><use href="#i-user"/></svg>范艷瓊</span>
-<span class="chip c-peach"><svg width="14" height="14"><use href="#i-wallet"/></svg>預算 NT$150（ATM 匯款）</span>
-<a class="btn" href="https://globalmarketing.fcu.edu.tw/" target="_blank" rel="noopener">前往官網</a>
-<button class="ico" id="theme" aria-label="切換深色／淺色模式"><svg width="18" height="18"><use href="#i-moon"/></svg></button>
-</div>
-</div>
+<div class="layout">
+<aside>
+<div class="brand"><div class="eb">專案三・GOOGLE ADS 搜尋廣告</div><h1>逢甲全球行銷碩士班投放報告</h1><p>范艷瓊｜行銷碩一<br>1151 行銷資料科學與洞察<br>報告日 2026/12/17</p></div>
 <nav class="tabs" role="tablist" aria-label="報告章節">
-<a class="tab" role="tab" href="#goal" aria-selected="true"><i>1</i>總覽與設定</a>
-<a class="tab" role="tab" href="#audience" aria-selected="false"><i>2</i>客群與關鍵字</a>
-<a class="tab" role="tab" href="#copy" aria-selected="false"><i>3</i>15 標題與 4 說明</a>
-<a class="tab" role="tab" href="#log" aria-selected="false"><i>4</i>投放與優化日誌</a>
-<a class="tab" role="tab" href="#result" aria-selected="false"><i>5</i>成效與反思</a>
+<a class="tab" role="tab" href="#goal" aria-selected="true"><i>01</i><b>總覽與設定</b><small>目標、預算、活動設定</small></a>
+<a class="tab" role="tab" href="#audience" aria-selected="false"><i>02</i><b>客群與關鍵字</b><small>三種搜尋意圖、28 個字詞</small></a>
+<a class="tab" role="tab" href="#copy" aria-selected="false"><i>03</i><b>廣告文案</b><small>15 個標題、4 項說明</small></a>
+<a class="tab" role="tab" href="#log" aria-selected="false"><i>04</i><b>投放日誌</b><small>零曝光的診斷過程</small></a>
+<a class="tab" role="tab" href="#result" aria-selected="false"><i>05</i><b>成效與反思</b><small>最終數據、下次怎麼做</small></a>
 </nav>
-</div></div>
+<div class="prog" aria-hidden="true"><span id="bar"></span></div>
+<div class="side-foot">
+<a href="https://globalmarketing.fcu.edu.tw/" target="_blank" rel="noopener">逢甲全球行銷碩士班官網<span>↗</span></a>
+<button id="theme" type="button">切換深色／淺色<span>◐</span></button>
+<p class="hint">鍵盤 ← → 切換章節・點圖放大</p>
+</div>
+</aside>
+<div class="content">
 
-<main class="w">
+<main>
 
 <!-- 1 總覽與設定 -->
 <div class="panel" role="tabpanel">
 <section class="hero" id="goal">
 <div>
-<span class="chip c-lav">逢甲大學全球行銷碩士班 × Google Ads 搜尋廣告</span>
+<div class="eb">CASE｜搜尋廣告 × 研究所招生</div>
 <h1>NT$150，讓想讀行銷研究所的人在 Google 上找到逢甲全球行銷碩士班</h1>
 <p class="lead">以「網站流量」為目標、「搜尋」為活動類型，為 globalmarketing.fcu.edu.tw 首頁投放搜尋廣告，並記錄從設定、零曝光診斷到調整的完整過程。報告日 2026/12/17。</p>
-<div class="mini">
-<div><b>NT$150</b><span>匯款預算</span></div>
-<div><b>NT$143</b><span>扣 5% 稅後可用</span></div>
-<div><b>12/10–15</b><span>投放期間</span></div>
-<div><b>28/15/4</b><span>關鍵字／標題／說明</span></div>
-</div>
+<dl class="facts">
+<div><dt>匯款預算</dt><dd><b>NT$150</b></dd></div>
+<div><dt>扣 5% 稅後可用</dt><dd><b>NT$143</b></dd></div>
+<div><dt>投放期間</dt><dd><b>12/10–15</b></dd></div>
+<div><dt>字詞／標題／說明</dt><dd><b>28・15・4</b></dd></div>
+</dl>
 </div>
 <figure>
 <div class="serp" role="img" aria-label="搜尋行銷研究所時的廣告呈現示意">
@@ -218,14 +245,14 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 </figure>
 </section>
 
-<div class="g3">
+<div class="story">
 <div class="hl c-sky"><small>01｜設定</small><b>搜尋廣告、全台灣、只留 Google 搜尋</b><p>小額預算集中在搜尋意圖最明確的版位，系統建議逐一判斷後才採用。</p></div>
 <div class="hl c-mint"><small>02｜關鍵字與文案</small><b>28 個關鍵字、15 標題、4 說明</b><p>關鍵字分直接、間接、延伸三類；每則宣稱都能在官網找到依據。</p></div>
 <div class="hl c-peach"><small>03｜投放結果</small><b>全程 0 曝光，4 次調整與診斷</b><p>依「沒有曝光的診斷順序」逐步排查，記錄每一步的證據與判斷。</p></div>
 </div>
 
 <div class="card">
-<div class="head"><div class="badge c-lav"><svg width="18" height="18"><use href="#i-gear"/></svg></div><div><h2>投放目標：讓對的人點進首頁</h2><p>主要目標「網站流量」、轉換目標「網頁瀏覽」。每一項設定都先問：系統建議什麼？我的選擇是什麼？為什麼？</p></div></div>
+<div class="head" data-eb="CHAPTER 01・設定"><div><h2>投放目標：讓對的人點進首頁</h2><p>主要目標「網站流量」、轉換目標「網頁瀏覽」。每一項設定都先問：系統建議什麼？我的選擇是什麼？為什麼？</p></div></div>
 <table>
 <thead><tr><th>設定</th><th>系統預設／建議</th><th>我的選擇與理由</th></tr></thead>
 <tbody>
@@ -242,7 +269,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 </div>
 
 <div class="card">
-<div class="head"><div class="badge c-sky"><svg width="18" height="18"><use href="#i-img"/></svg></div><div><h2>後台設定截圖</h2><p>點擊圖片可放大檢視。</p></div></div>
+<div class="head" data-eb="CHAPTER 01・證據"><div><h2>後台設定截圖</h2><p>點擊圖片可放大檢視。</p></div></div>
 <div class="figs">
 <figure><img src="img/ctype.jpg" alt="選擇廣告活動類型畫面，系統推薦最高成效，改選搜尋" loading="lazy"><figcaption>系統預設推薦「最高成效」，依規定改選「搜尋」。</figcaption></figure>
 <figure><img src="img/forecast.jpg" alt="日預算 25 元的預測畫面：每週約 22 次點擊、平均 CPC 約 7.96 元" loading="lazy"><figcaption>日預算 NT$25 時系統預測：每週約 22 次點擊、平均 CPC 約 NT$7.96。</figcaption></figure>
@@ -254,7 +281,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 <!-- 2 客群與關鍵字 -->
 <div class="panel" role="tabpanel" hidden>
 <section class="card" id="audience">
-<div class="head"><div class="badge c-peach"><svg width="18" height="18"><use href="#i-user"/></svg></div><div><h2>目標客群：正在決定讀哪一所行銷研究所的人</h2><p>三種搜尋意圖，對應不同的關鍵字與標題。</p></div></div>
+<div class="head" data-eb="CHAPTER 02・客群"><div><h2>目標客群：正在決定讀哪一所行銷研究所的人</h2><p>三種搜尋意圖，對應不同的關鍵字與標題。</p></div></div>
 <div class="g3">
 <div class="les c-lav"><h3>大三、大四的商管學生</h3><p>正在比較各校行銷相關研究所，會搜尋「行銷研究所」「行銷碩士」「研究所推薦」。搜尋意圖明確，是本次主要對象。</p></div>
 <div class="les c-mint"><h3>想要國際經歷的人</h3><p>對雙聯學位、海外學歷有興趣。逢甲全球行銷碩士班與英國 Essex 大學的 1+1 碩士雙聯是最大差異點。</p></div>
@@ -263,7 +290,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 </section>
 
 <div class="card">
-<div class="head"><div class="badge c-butter"><svg width="18" height="18"><use href="#i-cal"/></svg></div><div><h2>為什麼是 12 月：投放期正好在甄選報名開始前</h2><p>116 學年度碩士班甄選招生，招生名額 7 名。日期以民國年公告（115/12/22＝2026/12/22）。</p></div></div>
+<div class="head" data-eb="CHAPTER 02・時機"><div><h2>為什麼是 12 月：投放期正好在甄選報名開始前</h2><p>116 學年度碩士班甄選招生，招生名額 7 名。日期以民國年公告（115/12/22＝2026/12/22）。</p></div></div>
 <div class="tl">
 <div><b>11/27</b><span>簡章公告</span></div>
 <div class="now"><b>12/10–15</b><span>本次廣告投放</span></div>
@@ -278,7 +305,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 </div>
 
 <section class="card" id="keywords">
-<div class="head"><div class="badge c-mint"><svg width="18" height="18"><use href="#i-key"/></svg></div><div><h2>關鍵字：從精準詞組，到因應搜尋量的放寬</h2><p>第一版用 20 個詞組比對關鍵字，分三類；投放後因多個字詞「搜尋量偏低」而新增 8 個廣泛比對字詞，並以排除關鍵字擋掉求職與考試需求。</p></div></div>
+<div class="head" data-eb="CHAPTER 02・關鍵字"><div><h2>關鍵字：從精準詞組，到因應搜尋量的放寬</h2><p>第一版用 20 個詞組比對關鍵字，分三類；投放後因多個字詞「搜尋量偏低」而新增 8 個廣泛比對字詞，並以排除關鍵字擋掉求職與考試需求。</p></div></div>
 <div class="g3">
 <div class="kwc c-lav"><h3>直接相關</h3><p>已鎖定逢甲或本系所的人</p><div class="chips"><span>逢甲 行銷研究所</span><span>逢甲 全球行銷</span><span>逢甲大學 研究所</span><span>逢甲 碩士班</span><span>全球行銷碩士</span><span>全球行銷 碩士</span></div></div>
 <div class="kwc c-sky"><h3>間接相關</h3><p>正在比較行銷研究所的人</p><div class="chips"><span>行銷研究所</span><span>行銷碩士</span><span>行銷碩士班</span><span class="low">國際行銷 碩士</span><span class="low">品牌行銷 研究所</span><span>商學院 研究所</span><span>行銷研究所 推薦</span><span>台中 研究所</span><span>行銷 研究所 台中</span></div></div>
@@ -296,7 +323,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 <!-- 3 文案 -->
 <div class="panel" role="tabpanel" hidden>
 <section class="card" id="copy">
-<div class="head"><div class="badge c-lav"><svg width="18" height="18"><use href="#i-pen"/></svg></div><div><h2>廣告文案：15 個標題，各有分工</h2><p>回應式搜尋廣告會由系統任意組合標題，所以每個標題都要單獨看得懂、彼此不重複。依課堂教的分工：品牌、需求、時機與條件、差異點、學習方式、行動。所有宣稱都能在官網找到依據。</p></div></div>
+<div class="head" data-eb="CHAPTER 03・標題"><div><h2>廣告文案：15 個標題，各有分工</h2><p>回應式搜尋廣告會由系統任意組合標題，所以每個標題都要單獨看得懂、彼此不重複。依課堂教的分工：品牌、需求、時機與條件、差異點、學習方式、行動。所有宣稱都能在官網找到依據。</p></div></div>
 <div class="g3">
 <div class="hlg"><h3><span class="chip c-lav">品牌</span>先讓人知道是誰</h3><ol><li>逢甲全球行銷碩士班<small>18/30</small></li><li>逢甲商學院行銷碩士<small>18/30</small></li></ol><p>系所全名，對應「逢甲」相關搜尋，提高廣告關聯性。</p></div>
 <div class="hlg"><h3><span class="chip c-sky">需求</span>回應搜尋的那一刻</h3><ol><li>想讀行銷研究所？<small>16/30</small></li><li>台中讀行銷研究所<small>16/30</small></li></ol><p>直接重複搜尋字詞「行銷研究所」，問句製造對話感。</p></div>
@@ -308,7 +335,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 </section>
 
 <div class="card">
-<div class="head"><div class="badge c-mint"><svg width="18" height="18"><use href="#i-pen"/></svg></div><div><h2>4 項說明</h2><p>每項說明負責一個任務，括號內為字元數／上限 90。</p></div></div>
+<div class="head" data-eb="CHAPTER 03・說明"><div><h2>4 項說明</h2><p>每項說明負責一個任務，括號內為字元數／上限 90。</p></div></div>
 <div class="desc">
 <div><i>1</i><q>逢甲大學全球行銷碩士班，與企業高階主管共同設計課程，用真實個案練就品牌定位力。</q><span><small>78/90｜課程價值</small>交代「是什麼」與「學到什麼」，對應官網課程特色。</span></div>
 <div><i>2</i><q>116學年碩士甄選12/22起開放報名，僅招收7名，現在就看課程特色與師資介紹。</q><span><small>71/90｜時機＋行動</small>具體日期與名額比「名額有限」更可信，結尾給出下一步。</span></div>
@@ -325,7 +352,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 <!-- 4 日誌 -->
 <div class="panel" role="tabpanel" hidden>
 <section class="card" id="log">
-<div class="head"><div class="badge c-rose"><svg width="18" height="18"><use href="#i-route"/></svg></div><div><h2>投放過程：零曝光，一步步找原因</h2><p>入帳後連續兩天曝光為 0。依課堂教的「沒有曝光的診斷順序」：先查狀態與付款，再查字詞與搜尋量，最後才調整出價，一次只改一個主要變因。綠點為調整。</p></div></div>
+<div class="head" data-eb="CHAPTER 04・日誌"><div><h2>投放過程：零曝光，一步步找原因</h2><p>入帳後連續兩天曝光為 0。依課堂教的「沒有曝光的診斷順序」：先查狀態與付款，再查字詞與搜尋量，最後才調整出價，一次只改一個主要變因。粉色底為調整。</p></div></div>
 <ol class="steps">
 <li><time>12/10 00:38</time><span class="chip c-sky">付款</span><h3>手機銀行匯款 NT$150 至 Google 虛擬帳號</h3><p>帳戶要求單次最低儲值 400 元，但虛擬帳號仍收到 150 元；手續費 0。</p></li>
 <li><time>12/11 12:51</time><span class="chip c-sky">入帳</span><h3>入帳 NT$150，可用資金 NT$143</h3><p>150 − 7（5% 營業稅預付）＝ 143。廣告狀態「符合資格（學習中）」。</p></li>
@@ -342,7 +369,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 </section>
 
 <div class="card">
-<div class="head"><div class="badge c-sky"><svg width="18" height="18"><use href="#i-img"/></svg></div><div><h2>過程證據</h2><p>點擊圖片可放大檢視。</p></div></div>
+<div class="head" data-eb="CHAPTER 04・證據"><div><h2>過程證據</h2><p>點擊圖片可放大檢視。</p></div></div>
 <div class="figs">
 <figure><img src="img/kwstatus.jpg" alt="關鍵字狀態：部分字詞不符合資格、搜尋量偏低" loading="lazy"><figcaption>12/12 關鍵字狀態：「不符合資格－搜尋量偏低」。</figcaption></figure>
 <figure><img src="img/kwtw.jpg" alt="12/14 關鍵字列表：碩士班等廣泛比對字詞符合資格，曝光 0" loading="lazy"><figcaption>12/14 新增的廣泛比對字詞皆「符合資格」，曝光仍為 0。</figcaption></figure>
@@ -358,21 +385,21 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 <div class="panel" role="tabpanel" hidden>
 <section id="result" class="panel" style="gap:18px">
 <div class="card" style="padding-bottom:18px">
-<div class="head" style="margin-bottom:0"><div class="badge c-peach"><svg width="18" height="18"><use href="#i-eye"/></svg></div><div><h2>成效：全程 0 曝光、0 點擊</h2><p>以曝光、點擊、點閱率、平均 CPC 與費用評估。因無法在學校官網安裝 Google 代碼，轉換（網頁瀏覽）無法由 Ads 直接衡量。</p></div></div>
+<div class="head" style="margin-bottom:0" data-eb="CHAPTER 05・成效"><div><h2>成效：全程 0 曝光、0 點擊</h2><p>以曝光、點擊、點閱率、平均 CPC 與費用評估。因無法在學校官網安裝 Google 代碼，轉換（網頁瀏覽）無法由 Ads 直接衡量。</p></div></div>
 </div>
-<div class="tiles">
-<div class="stat"><div class="badge c-lav"><svg width="18" height="18"><use href="#i-eye"/></svg></div><span>曝光次數</span><strong>0</strong><small>12/9–12/16</small></div>
-<div class="stat"><div class="badge c-sky"><svg width="18" height="18"><use href="#i-click"/></svg></div><span>點擊次數</span><strong>0</strong><small>12/9–12/16</small></div>
-<div class="stat"><div class="badge c-mint"><svg width="18" height="18"><use href="#i-pct"/></svg></div><span>點閱率 CTR</span><strong>—</strong><small>曝光為 0，無法計算</small></div>
-<div class="stat"><div class="badge c-butter"><svg width="18" height="18"><use href="#i-coin"/></svg></div><span>平均 CPC</span><strong>—</strong><small>點擊為 0，無法計算</small></div>
-<div class="stat"><div class="badge c-peach"><svg width="18" height="18"><use href="#i-wallet"/></svg></div><span>費用</span><strong>NT$0</strong><small>可用 NT$143 未動用</small></div>
+<div class="kpis">
+<div><span>曝光次數</span><strong>0</strong><small>12/9–12/16</small></div>
+<div><span>點擊次數</span><strong>0</strong><small>12/9–12/16</small></div>
+<div><span>點閱率 CTR</span><strong>—</strong><small>曝光為 0，無法計算</small></div>
+<div><span>平均 CPC</span><strong>—</strong><small>點擊為 0，無法計算</small></div>
+<div><span>費用</span><strong>NT$0</strong><small>可用 NT$143 未動用</small></div>
 </div>
 <p class="note">廣告活動已於 12/15 結束，統計區間 12/9–12/16。CPC 調至 NT$50、日預算調至 NT$150 後仍為 0 曝光。因全程無曝光，無法分析年齡、性別、裝置與管道成效。</p>
 <div class="card"><figure><img src="img/final.jpg" alt="廣告群組頁：12/9–16 點擊 0、曝光 0、費用 $0，廣告活動已結束" loading="lazy"><figcaption>最終數據（12/9–16）：點擊 0、曝光 0、費用 $0.00，狀態「廣告活動已結束」。</figcaption></figure></div>
 </section>
 
 <section class="card" id="reflect">
-<div class="head"><div class="badge c-butter"><svg width="18" height="18"><use href="#i-bulb"/></svg></div><div><h2>反思：小預算投放，最先要過的是「能不能被看見」</h2></div></div>
+<div class="head" data-eb="CHAPTER 05・反思"><div><h2>反思：小預算投放，最先要過的是「能不能被看見」</h2></div></div>
 <div class="g2">
 <div class="les c-lav"><h3>精準與搜尋量的取捨</h3><p>詞組比對能避免浪費，但碩士班是小眾需求，太精準的字詞連參加競價的資格都沒有。小預算更需要先確認每個字詞「有沒有人搜尋」。</p></div>
 <div class="les c-peach"><h3>CPC 要看市場，不是看自己的預算</h3><p>12 月是研究所招生季，各校同時投放。我用「預算 ÷ 想要的點擊數」反推 CPC，但競價價格由市場決定；老師也指出，關鍵字的競價大多高於我設定的 CPC。廣告符合資格不代表會出現。最終仍為 0 曝光；依診斷結果與老師說明，推測是競價低於市場價且處於招生旺季，但後台未提供明確原因，無法確認。</p></div>
@@ -394,7 +421,7 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 
 </main>
 
-<footer><div class="w">
+<footer>
 <b style="color:var(--ink)">資料來源</b>
 <ul>
 <li><a href="https://globalmarketing.fcu.edu.tw/">逢甲大學全球行銷碩士班官網</a>（招生時程、名額、雙聯、課程特色）</li>
@@ -403,35 +430,40 @@ dialog img{max-width:94vw;max-height:90vh;border-radius:12px;cursor:zoom-out}
 <li>Google Ads 後台截圖（12/9–12/16）；截圖已省略帳號與付款資訊</li>
 </ul>
 1151 行銷資料科學與洞察｜專案三｜范艷瓊
-</div></footer>
+</footer>
+</div></div>
 
-<div class="pager" aria-label="切換章節"><button id="prev" aria-label="上一章">‹</button><span><b id="cur">1</b> / 5</span><button id="next" aria-label="下一章">›</button></div>
 <dialog id="lb" aria-label="放大圖片"><img alt=""></dialog>
 
 <script>
 (function(){
-var tabs=[].slice.call(document.querySelectorAll('.tab')),panels=[].slice.call(document.querySelectorAll('main>.panel')),cur=document.getElementById('cur'),idx=0;
+var tabs=[].slice.call(document.querySelectorAll('.tab')),panels=[].slice.call(document.querySelectorAll('main>.panel')),bar=document.getElementById('bar'),idx=0;
 var map={goal:0,audience:1,keywords:1,copy:2,log:3,result:4,reflect:4};
+var names=tabs.map(function(t){return t.querySelector('b').textContent});
+panels.forEach(function(p,k){
+  var d=document.createElement('div');d.className='pn';
+  if(k>0){var a=document.createElement('button');a.type='button';a.innerHTML='<small>← 上一章</small><b>'+names[k-1]+'</b>';a.onclick=function(){go(k-1)};d.appendChild(a)}
+  if(k<panels.length-1){var b=document.createElement('button');b.type='button';b.className='nx';b.innerHTML='<small>下一章 →</small><b>'+names[k+1]+'</b>';b.onclick=function(){go(k+1)};d.appendChild(b)}
+  p.appendChild(d);
+});
 function show(i,anchor){
   idx=Math.max(0,Math.min(panels.length-1,i));
   panels.forEach(function(p,k){p.hidden=k!==idx});
   tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===idx)});
-  cur.textContent=idx+1;
+  bar.style.width=((idx+1)/panels.length*100)+'%';
   var el=anchor&&document.getElementById(anchor);
   if(el&&map[anchor]===idx&&anchor!==tabs[idx].hash.slice(1))el.scrollIntoView();else window.scrollTo(0,0);
-  tabs[idx].scrollIntoView({block:'nearest',inline:'nearest'});
+  if(innerWidth<=960)tabs[idx].scrollIntoView({block:'nearest',inline:'nearest'});
 }
 function go(i){show(i);try{history.replaceState(null,'',tabs[idx].hash)}catch(e){}}
 tabs.forEach(function(t,k){t.addEventListener('click',function(e){e.preventDefault();go(k)})});
-document.getElementById('prev').onclick=function(){go(idx-1)};
-document.getElementById('next').onclick=function(){go(idx+1)};
 document.addEventListener('keydown',function(e){
   if(e.target.closest&&e.target.closest('input,textarea,select'))return;
   if(document.getElementById('lb').open)return;
   if(e.key==='ArrowRight'||e.key==='PageDown')go(idx+1);
   if(e.key==='ArrowLeft'||e.key==='PageUp')go(idx-1);
 });
-function fromHash(){var h=location.hash.slice(1);if(h in map)show(map[h],h)}
+function fromHash(){var h=location.hash.slice(1);if(h in map)show(map[h],h);else show(0)}
 window.addEventListener('hashchange',fromHash);fromHash();
 var lb=document.getElementById('lb'),lbi=lb.querySelector('img');
 document.addEventListener('click',function(e){
